@@ -1,0 +1,49 @@
+NEON BREACH v3.0 — Audio Credits & Licenses
+==========================================
+
+All audio assets in this directory are bundled locally for 100% offline playback
+with zero external runtime dependencies.
+
+1. Kenney Game Assets (CC0 1.0 Universal - Public Domain)
+---------------------------------------------------------
+Original Author: Kenney (https://kenney.nl)
+License: Creative Commons Zero (CC0 1.0 Universal)
+Mirrors:
+- Boyquotes/kenney-impact-sounds-for-godot
+  - sfx/hit.ogg (from impact_metal_light_000.ogg)
+  - sfx/hit_crit.ogg (from impact_glass_medium_000.ogg)
+  - sfx/execute.ogg (from impact_glass_heavy_001.ogg)
+- Boyquotes/kenney-sci-fi-sounds-for-godot
+  - sfx/destroy.ogg (from explosion_crunch_000.ogg)
+  - sfx/destroy_elite.ogg (from low_frequency_explosion_000.ogg)
+  - sfx/zap.ogg (from laser_retro_002.ogg)
+  - sfx/boss_alert.ogg (from force_field_002.ogg)
+- Calinou/kenney-interface-sounds
+  - sfx/shard.wav (from select_005.wav)
+  - sfx/upgrade.wav (from confirmation_003.wav)
+  - sfx/ui_click.wav (from click_003.wav)
+  - sfx/error.wav (from bong_001.wav)
+
+2. Custom Multi-Layer DSP SFX (CC0 1.0 Universal / Project Original)
+--------------------------------------------------------------------
+Generated offline via multi-layer Web-grade DSP synthesis (sub-bass impact,
+harmonic transients, biquad-filtered noise, and Schroeder reverb tail) at
+44.1 kHz 16-bit PCM:
+- sfx/emp.wav
+- sfx/railgun_charge.wav
+- sfx/railgun_fire.wav
+- sfx/rift_implode.wav
+- sfx/barrage.wav
+- sfx/stagger.wav
+- sfx/boss_phase.wav
+- sfx/hazard_warn.wav
+- sfx/supernova.wav
+- sfx/fever_up.wav
+- sfx/victory.wav
+
+3. Synthwave BGM Loops (CC0 1.0 Universal / Project Original)
+-------------------------------------------------------------
+Seamless bar-aligned 8-bar stereo loops generated offline at 22,050 Hz 16-bit PCM:
+- bgm/bgm_tree.wav   (84 BPM — Deep Cyber Ambient Pulse)
+- bgm/bgm_arena.wav  (124 BPM — Synthwave Drive)
+- bgm/bgm_boss.wav   (138 BPM — Industrial Darksynth)
